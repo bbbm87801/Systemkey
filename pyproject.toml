@@ -1,0 +1,11 @@
+[project]
+name = "msk-license-system"
+version = "1.0.0"
+description = "MSK License Management System with Discord Bot and API"
+authors = ["MSK Tools <admin@msktool.shop>"]
+requires-python = ">=3.11"
+dependencies = [
+    "discord.py>=2.6.3",
+    "flask>=3.0,<4",
+    "gunicorn>=23.0.0",
+]
