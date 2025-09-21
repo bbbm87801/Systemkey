@@ -1,1 +1,1 @@
-web: sh -lc "source /app/.venv/bin/activate && python -c 'import main; main.run_bot()' & exec /app/.venv/bin/gunicorn -w 1 -k gthread --threads 8 -b 0.0.0.0:$PORT 'main:app'"
+web: /app/.venv/bin/python -c 'import main; main.run_bot()' & exec /app/.venv/bin/gunicorn -w 1 -k gthread --threads 8 -b 0.0.0.0:$PORT 'main:app'
